@@ -129,10 +129,10 @@ footer{padding:34px 0 50px;color:var(--mut);font-size:13.5px;text-align:center}
 </header>
 
 <div class="stats">
-  <div class="stat"><b class="grad">11</b><span><span data-l="en">projects with public code</span><span data-l="ar">مشروعاً بكود مفتوح</span></span></div>
+  <div class="stat"><b class="grad">10</b><span><span data-l="en">projects with public code</span><span data-l="ar">مشروعاً بكود مفتوح</span></span></div>
   <div class="stat"><b class="grad">1</b><span><span data-l="en">open-source PR merged</span><span data-l="ar">مساهمة مدموجة في مكتبة مفتوحة</span></span></div>
   <div class="stat"><b class="grad">0.849</b><span><span data-l="en">test ROC-AUC, churn pipeline</span><span data-l="ar">ROC-AUC على بيانات الاختبار</span></span></div>
-  <div class="stat"><b class="grad">7</b><span><span data-l="en">live demos you can open</span><span data-l="ar">تجارب حيّة يمكنك فتحها</span></span></div>
+  <div class="stat"><b class="grad">6</b><span><span data-l="en">live demos you can open</span><span data-l="ar">تجارب حيّة يمكنك فتحها</span></span></div>
 </div>
 
 <section id="work">
@@ -140,16 +140,6 @@ footer{padding:34px 0 50px;color:var(--mut);font-size:13.5px;text-align:center}
   <h2><span data-l="en">Projects</span><span data-l="ar">المشاريع</span></h2>
   <p class="sub"><span data-l="en">Each project states what it measured and where it falls short.</span><span data-l="ar">كل مشروع يذكر ما قاسه وأين يقصّر.</span></p>
   <div class="grid">
-    <article class="card feat">
-      <div class="big">
-        <div class="chips"><span>FastAPI</span><span>PostgreSQL</span><span>scikit-learn</span></div>
-        <h3>Sindbad</h3>
-        <p><span data-l="en">Arabic/English B2B marketplace with an admin dashboard and a hybrid recommender: TF-IDF content similarity, item-item collaborative filtering, SVD, and a popularity fallback for new users.</span><span data-l="ar">سوق إلكتروني ثنائي اللغة (عربي/إنجليزي) للشركات، مع لوحة إدارة ونظام توصية هجين: تشابه المحتوى TF-IDF، والتصفية التعاونية، وSVD، مع الاعتماد على الشعبية للمستخدمين الجدد.</span></p>
-        <div class="res"><span data-l="en"><em>HitRate@10 0.758</em> vs 0.205 for popularity, measured on synthetic buyers (stated in the README). 26 tests.</span><span data-l="ar"><em>HitRate@10 = 0.758</em> مقابل 0.205 للشعبية، مقاسة على مشترين اصطناعيين (مذكور في الـREADME). 26 اختباراً.</span></div>
-        <div class="row"><a href="https://sindbad.onrender.com" target="_blank" rel="noopener"><span data-l="en">Live demo ↗</span><span data-l="ar">تجربة حيّة ↗</span></a><a href="https://github.com/mahmoudabdalhamid10-alt/sindbad" target="_blank" rel="noopener">GitHub ↗</a></div>
-      </div>
-      <div class="code"><span class="c"># hybrid score for a buyer</span><br>score = <span class="k">w1</span> * tfidf_content(item, history)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ <span class="k">w2</span> * item_item_cf(item, buyer)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ <span class="k">w3</span> * svd_latent(item, buyer)<br><br><span class="c"># new buyer, no history</span><br>score = popularity(item)<br><br><span class="s">HitRate@10: 0.758 (popularity 0.205)</span><br><span class="c"># synthetic data, see README</span></div>
-    </article>
 
     <article class="card">
       <div class="chips"><span>ONNX</span><span>JavaScript</span><span>Arabic UI</span></div>
@@ -265,4 +255,4 @@ footer{padding:34px 0 50px;color:var(--mut);font-size:13.5px;text-align:center}
 })();
 </script>
 </body>
-  </html>
+</html>

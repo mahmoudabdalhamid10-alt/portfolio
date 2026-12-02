@@ -146,7 +146,7 @@ footer{padding:34px 0 50px;color:var(--mut);font-size:13.5px;text-align:center}
         <h3>Sindbad</h3>
         <p><span data-l="en">Arabic/English B2B marketplace with an admin dashboard and a hybrid recommender: TF-IDF content similarity, item-item collaborative filtering, SVD, and a popularity fallback for new users.</span><span data-l="ar">سوق إلكتروني ثنائي اللغة (عربي/إنجليزي) للشركات، مع لوحة إدارة ونظام توصية هجين: تشابه المحتوى TF-IDF، والتصفية التعاونية، وSVD، مع الاعتماد على الشعبية للمستخدمين الجدد.</span></p>
         <div class="res"><span data-l="en"><em>HitRate@10 0.758</em> vs 0.205 for popularity, measured on synthetic buyers (stated in the README). 26 tests.</span><span data-l="ar"><em>HitRate@10 = 0.758</em> مقابل 0.205 للشعبية، مقاسة على مشترين اصطناعيين (مذكور في الـREADME). 26 اختباراً.</span></div>
-        <div class="row"><a href="https://sindbad.onrender.com" target="_blank" rel="noopener"><span data-l="en">Live demo ↗</span><span data-l="ar">تجربة حيّة ↗</span></a><a href="https://github.com/mahmoudabdalhamid10-alt/sindbad" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <div class="row"><a href="https://sindbad.onrender.com" target="_blank" rel="noopener"><span data-l="en">Live demo ↗</span><span data-l="ar">تجربة حيّة ↗</span></a></div>
       </div>
       <div class="code"><span class="c"># hybrid score for a buyer</span><br>score = <span class="k">w1</span> * tfidf_content(item, history)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ <span class="k">w2</span> * item_item_cf(item, buyer)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ <span class="k">w3</span> * svd_latent(item, buyer)<br><br><span class="c"># new buyer, no history</span><br>score = popularity(item)<br><br><span class="s">HitRate@10: 0.758 (popularity 0.205)</span><br><span class="c"># synthetic data, see README</span></div>
     </article>
@@ -172,7 +172,7 @@ footer{padding:34px 0 50px;color:var(--mut);font-size:13.5px;text-align:center}
       <h3>Egypt Open Data API</h3>
       <p><span data-l="en">JSON API for official fuel prices, EGP reference rates and World Bank series. Every response names its source and licence.</span><span data-l="ar">واجهة JSON لأسعار الوقود الرسمية وأسعار صرف الجنيه وسلاسل البنك الدولي. كل استجابة تذكر مصدرها ورخصتها.</span></p>
       <div class="res"><span data-l="en"><em>Live</em> on Render with OpenAPI docs at /docs.</span><span data-l="ar"><em>يعمل مباشرة</em> على Render مع توثيق OpenAPI على /docs.</span></div>
-      <div class="row"><a href="https://egypt-open-data-api.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Live API ↗</span><span data-l="ar">الواجهة ↗</span></a><a href="https://github.com/mahmoudabdalhamid10-alt/egypt-open-data-api" target="_blank" rel="noopener">GitHub ↗</a></div>
+      <div class="row"><a href="https://egypt-open-data-api.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Live API ↗</span><span data-l="ar">الواجهة ↗</span></a></div>
     </article>
 
     <article class="card">
@@ -180,31 +180,28 @@ footer{padding:34px 0 50px;color:var(--mut);font-size:13.5px;text-align:center}
       <h3>telco-churn-pipeline</h3>
       <p><span data-l="en">Churn prediction on the IBM Telco data: leakage-safe pipeline, calibrated probabilities, cost-based decision threshold, test set used once.</span><span data-l="ar">التنبؤ بانسحاب العملاء على بيانات IBM Telco: خط معالجة بلا تسرّب بيانات، واحتمالات معايَرة، وعتبة قرار مبنية على التكلفة، ومجموعة اختبار تُستخدم مرة واحدة.</span></p>
       <div class="res"><span data-l="en">Test <em>ROC-AUC 0.849</em>.</span><span data-l="ar">اختبار <em>ROC-AUC = 0.849</em>.</span></div>
-      <div class="row"><a href="https://github.com/mahmoudabdalhamid10-alt/telco-churn-pipeline" target="_blank" rel="noopener">GitHub ↗</a></div>
-    </article>
+      </article>
 
     <article class="card">
       <div class="chips"><span>DTW</span><span>ROCKET</span><span>UCR</span></div>
       <h3>timeseries-benchmark</h3>
       <p><span data-l="en">Time-series classification and clustering on five UCR datasets: Euclidean vs DTW 1-NN vs a ROCKET-style classifier written from scratch.</span><span data-l="ar">تصنيف وتجميع السلاسل الزمنية على خمس مجموعات UCR: المسافة الإقليدية مقابل DTW مع 1-NN مقابل مصنّف على طريقة ROCKET مكتوب من الصفر.</span></p>
       <div class="res"><span data-l="en"><em>Reproducible</em>, with tests and raw result tables.</span><span data-l="ar"><em>قابل لإعادة التنفيذ</em>، مع اختبارات وجداول نتائج خام.</span></div>
-      <div class="row"><a href="https://github.com/mahmoudabdalhamid10-alt/timeseries-benchmark" target="_blank" rel="noopener">GitHub ↗</a></div>
-    </article>
+      </article>
 
     <article class="card">
       <div class="chips"><span>TF-IDF</span><span>Logistic regression</span><span>NLP</span></div>
       <h3>Masreyyat</h3>
       <p><span data-l="en">Egyptian Arabic sentiment baseline (character n-gram TF-IDF and logistic regression), stress-tested on Egyptian-dialect tweets.</span><span data-l="ar">نموذج أساسي لتحليل المشاعر بالعامية المصرية (TF-IDF على مستوى الحروف وانحدار لوجستي)، مع اختباره على تغريدات باللهجة المصرية.</span></p>
       <div class="res"><span data-l="en"><em>94.4%</em> in-domain, <em>54.0%</em> on Egyptian tweets. The gap is the point of the project.</span><span data-l="ar"><em>94.4%</em> داخل المجال، و<em>54.0%</em> على التغريدات المصرية. الفجوة هي جوهر المشروع.</span></div>
-      <div class="row"><a href="https://github.com/mahmoudabdalhamid10-alt/masreyyat" target="_blank" rel="noopener">GitHub ↗</a></div>
-    </article>
+      </article>
 
     <article class="card">
       <div class="chips"><span>Cloudflare Workers</span><span>Arabic / English</span><span>Voice</span></div>
       <h3><span data-l="en">Sahbi</span><span data-l="ar">صاحبي</span></h3>
       <p><span data-l="en">An AI chat assistant website with Egyptian Arabic and English, voice input and spoken replies, five personas, and a study lab with spaced repetition.</span><span data-l="ar">موقع مساعد دردشة بالذكاء الاصطناعي بالعامية المصرية والإنجليزية، مع إدخال صوتي وردود منطوقة، وخمس شخصيات، ومختبر مذاكرة بالتكرار المتباعد.</span></p>
       <div class="res"><span data-l="en"><em>Live</em> on Cloudflare Workers. Free tier is limited to 20 messages a day.</span><span data-l="ar"><em>يعمل مباشرة</em> على Cloudflare Workers. الباقة المجانية 20 رسالة يومياً.</span></div>
-      <div class="row"><a href="https://sahbi-assistant.mahmoudabdalhamid10.workers.dev/" target="_blank" rel="noopener"><span data-l="en">Live ↗</span><span data-l="ar">حيّ ↗</span></a><a href="https://github.com/mahmoudabdalhamid10-alt/sahbi" target="_blank" rel="noopener">GitHub ↗</a></div>
+      <div class="row"><a href="https://sahbi-assistant.mahmoudabdalhamid10.workers.dev/" target="_blank" rel="noopener"><span data-l="en">Live ↗</span><span data-l="ar">حيّ ↗</span></a></div>
     </article>
   </div>
 </section>
@@ -237,7 +234,7 @@ footer{padding:34px 0 50px;color:var(--mut);font-size:13.5px;text-align:center}
       <li><b>Muzakkir</b>: <span data-l="en">browser-only AI study companion</span><span data-l="ar">رفيق مذاكرة بالذكاء الاصطناعي داخل المتصفح</span> · <a href="https://mahmoudabdalhamid10-alt.github.io/muzakkir/" target="_blank" rel="noopener">live</a></li>
       <li><b>Medu Neter</b>: <span data-l="en">English-to-hieroglyphs typewriter</span><span data-l="ar">آلة كاتبة من الإنجليزية إلى الهيروغليفية</span> · <a href="https://mahmoudabdalhamid10-alt.github.io/medu-neter/" target="_blank" rel="noopener">live</a></li>
       <li><b>polite-scraper</b>: <span data-l="en">scraper that obeys robots.txt and rate limits</span><span data-l="ar">أداة جمع بيانات تحترم robots.txt وحدود المعدّل</span> · <a href="https://polite-scraper.onrender.com/" target="_blank" rel="noopener">live</a></li>
-      <li><b>heart-disease-prediction</b> · <a href="https://github.com/mahmoudabdalhamid10-alt/heart-disease-prediction" target="_blank" rel="noopener">GitHub</a></li>
+      <li><b>heart-disease-prediction</b></li>
     </ul></div>
     <div class="ul"><h3><span data-l="en">Team and challenge projects</span><span data-l="ar">مشاريع فريق ومسابقات</span></h3><ul>
       <li><b>Amun</b>: <span data-l="en">NASA Space Apps Cairo 2026 mission designer (team)</span><span data-l="ar">مصمّم مهام لمسابقة NASA Space Apps القاهرة 2026 (فريق)</span> · <a href="https://amun-seven.vercel.app" target="_blank" rel="noopener">live</a> · <a href="https://github.com/mahmoudabdalhamid10-alt/amun" target="_blank" rel="noopener">GitHub</a><br><b>HORUS</b>: <span data-l="en">NASA Space Apps mission design tool</span><span data-l="ar">أداة تصميم مهام لمسابقة NASA Space Apps</span></li>
